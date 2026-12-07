@@ -1,6 +1,6 @@
 # Remote FAQ MCP
 
-A small Python-native **Model Context Protocol (MCP)** learning project demonstrating **StreamableHTTP** end to end using the official `mcp` Python SDK v2 (`MCPServer` and `Client`).
+A Python-native **Model Context Protocol (MCP)** server using **StreamableHTTP** and the official `mcp` Python SDK v2 (`MCPServer` and `Client`).
 
 It exposes one read-only tool, `search_faq(query)`, backed by a local 10-entry JSON dataset (`data/faq.json`) using case-insensitive keyword matching (not semantic search).
 
