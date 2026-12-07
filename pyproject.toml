@@ -3,7 +3,9 @@ name = "remote-faq-mcp"
 version = "0.1.0"
 description = "A small Python-native MCP learning project demonstrating StreamableHTTP"
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "mcp>=2.3.0",
+]
 
 [dependency-groups]
 dev = [
