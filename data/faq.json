@@ -1,0 +1,62 @@
+[
+  {
+    "id": "faq-01",
+    "category": "getting-started",
+    "question": "How do I create an API key?",
+    "answer": "Open Settings > Developer > API Keys in the dashboard and click Generate Key. Copy the token immediately because it is only shown once."
+  },
+  {
+    "id": "faq-02",
+    "category": "getting-started",
+    "question": "What are the rate limits for the free tier?",
+    "answer": "Free tier accounts can send up to 60 requests per minute and 1,000 requests per day. Exceeding the limit returns HTTP 429."
+  },
+  {
+    "id": "faq-03",
+    "category": "security",
+    "question": "How do I rotate a compromised API key?",
+    "answer": "Generate a new API key first, update your local environment variables or secrets manager, and then revoke the old key from the dashboard."
+  },
+  {
+    "id": "faq-04",
+    "category": "security",
+    "question": "Are webhook payloads signed?",
+    "answer": "Yes. Every webhook request includes an X-Signature-256 header computed with HMAC-SHA256 using your workspace webhook secret."
+  },
+  {
+    "id": "faq-05",
+    "category": "billing",
+    "question": "Can I switch between monthly and annual billing?",
+    "answer": "Yes. You can change your billing interval from Billing > Plan in the dashboard. Annual plans apply at the start of the next billing cycle."
+  },
+  {
+    "id": "faq-06",
+    "category": "billing",
+    "question": "Where can I download past invoices?",
+    "answer": "Past PDF invoices are available under Billing > Invoices. Workspace owners and billing admins can download them at any time."
+  },
+  {
+    "id": "faq-07",
+    "category": "api",
+    "question": "Which HTTP status codes indicate a retryable error?",
+    "answer": "HTTP 429 (Too Many Requests) and 5xx responses such as 502 or 503 are safe to retry with exponential backoff."
+  },
+  {
+    "id": "faq-08",
+    "category": "api",
+    "question": "How does pagination work on list endpoints?",
+    "answer": "List endpoints use cursor-based pagination. Pass the next_cursor value from the previous response as the cursor query parameter."
+  },
+  {
+    "id": "faq-09",
+    "category": "troubleshooting",
+    "question": "Why am I seeing HTTP 401 Unauthorized errors?",
+    "answer": "Check that your Authorization header uses the Bearer scheme, the API key has not been revoked, and there are no trailing newlines in the token."
+  },
+  {
+    "id": "faq-10",
+    "category": "troubleshooting",
+    "question": "How do I contact support for a failed deployment?",
+    "answer": "Include your workspace ID, deployment timestamp, and the request ID from the response headers when opening a ticket in the support portal."
+  }
+]
