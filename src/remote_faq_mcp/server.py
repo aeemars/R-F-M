@@ -25,3 +25,17 @@ def search_faq(query: str) -> list[FAQEntry]:
         return search_faqs(query)
     except ValueError as exc:
         raise ToolError(str(exc)) from exc
+
+
+def main() -> None:
+    """Run the Remote FAQ MCP server over StreamableHTTP on localhost."""
+    mcp.run(
+        transport="streamable-http",
+        host="127.0.0.1",
+        port=8000,
+        streamable_http_path="/mcp",
+    )
+
+
+if __name__ == "__main__":
+    main()
